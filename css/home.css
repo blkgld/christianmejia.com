@@ -168,6 +168,16 @@
   }
 
   .home-intro__links { clear: both; }  
+
+   
+  .home-intro__text {
+    font-size: 1.0625rem;      
+    line-height: 1.55;
+    text-align: left;         
+    text-wrap: pretty;         
+    hyphens: auto;            
+    hyphenate-limit-chars: 7 3 3;  
+  }
 }
 
 @media (max-width: 720px) {
@@ -190,4 +200,13 @@
   }
 
   .home-intro__links { clear: both; } 
+    
+  .home-intro__text {
+    font-size: 1.0625rem;      
+    line-height: 1.55;
+    text-align: left;          
+    text-wrap: pretty;         
+    hyphens: auto;             
+    hyphenate-limit-chars: 7 3 3;  
+  }
 }
