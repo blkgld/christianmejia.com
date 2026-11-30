@@ -149,14 +149,13 @@
   .home-intro__logo { display: block; margin-left: auto; margin-right: auto; width: 50%; }
 }
 
-@media (max-width: 720px) {
-  .home-hero { min-height: 20rem; }
-  .home-hero__title { font-size: min(19vw, 17svh); }
-  .home-hero__ja { font-size: 0.8rem; letter-spacing: 0.05em; }
+@media (max-width: 820px) {
+  .home-intro__inner { grid-template-columns: 1fr; gap: 1rem; }
+  .home-intro__logo { display: block; margin-left: auto; margin-right: auto; width: 50%; }
 
-  /* Hola image shape-outside */
-  .home-intro__inner { display: block; }       /* cancels the 1-column grid */
-  .home-intro__inner > div { display: contents; }  /* image + paragraphs become siblings */
+    /* Hola image shape-outside */
+  .home-intro__inner { display: block; }       
+  .home-intro__inner > div { display: contents; }  
 
   .home-intro__logo {
     float: left;
@@ -164,9 +163,31 @@
     height: auto;
     margin: 0 1.25rem 0.5rem 0;
     shape-outside: url("/assets/images/cm-hola-smile.svg");
-    shape-image-threshold: 0.1;  /* text treats anything not fully clear as solid */
-    shape-margin: 0.75rem;       /* breathing room between art and text */
+    shape-image-threshold: 0.1;  
+    shape-margin: 0.75rem;      
   }
 
-  .home-intro__links { clear: both; }  /* keeps "Want to know more?" below the float */
+  .home-intro__links { clear: both; }  
+}
+
+@media (max-width: 720px) {
+  .home-hero { min-height: 20rem; }
+  .home-hero__title { font-size: min(19vw, 17svh); }
+  .home-hero__ja { font-size: 0.8rem; letter-spacing: 0.05em; }
+
+  /* Hola image shape-outside */
+  .home-intro__inner { display: block; }       
+  .home-intro__inner > div { display: contents; }  
+
+  .home-intro__logo {
+    float: left;
+    width: 44%;                  /* the "width of the div": 40-50% works well */
+    height: auto;
+    margin: 0 1.25rem 0.5rem 0;
+    shape-outside: url("/assets/images/cm-hola-smile.svg");
+    shape-image-threshold: 0.1;  
+    shape-margin: 0.75rem;       
+  }
+
+  .home-intro__links { clear: both; } 
 }
